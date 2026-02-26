@@ -9,7 +9,7 @@
 
 **TaskFlow** es una aplicación de escritorio desarrollada en Java que implementa un **sistema de gestión de tareas** utilizando una **lista circular** como estructura de datos principal. Este proyecto demuestra la implementación práctica de estructuras de datos fundamentales en un entorno de aplicación real.
 
-![Vista Principal de la Aplicación](screenshot.png) *<!-- Agrega una captura de pantalla aquí -->*
+<img width="1581" height="931" alt="image" src="https://github.com/user-attachments/assets/1fc5cee9-ef21-47a6-be2f-bceb1a978c77" />
 
 ## ✨ Características Principales
 
@@ -42,3 +42,4 @@
 - **Lista Circular** - Estructura de datos personalizada
 
 ## 📁 Estructura del Proyecto
+<img width="377" height="361" alt="image" src="https://github.com/user-attachments/assets/ad404f67-9831-480a-a31b-2b7d240f3f55" />
